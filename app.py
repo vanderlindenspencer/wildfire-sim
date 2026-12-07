@@ -44,7 +44,7 @@ moisture = st.sidebar.slider(
 )
 
 wind_speed = st.sidebar.slider(
-    "Wind speed (m/s)", min_value=0.0, max_value=30.0,
+    "Wind speed (m/s)", min_value=0.0, max_value=15.0,
     value=5.0, step=0.5
 )
 
